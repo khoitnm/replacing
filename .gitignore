@@ -67,3 +67,6 @@ build.properties
 src/main/resources/static/node_modules
 gradle*
 out/
+
+# private names for scripts/check_portability.py
+.skill-lint-private-terms
